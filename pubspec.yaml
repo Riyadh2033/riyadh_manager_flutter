@@ -1,0 +1,17 @@
+name: riyadh_manager
+description: MikroTik hotspot management app
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  supabase_flutter: ^1.10.25
+  http: ^1.2.0
+  qr_flutter: ^4.1.0
+
+flutter:
+  uses-material-design: true
